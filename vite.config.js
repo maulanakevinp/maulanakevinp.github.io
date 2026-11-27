@@ -6,7 +6,8 @@ export default defineConfig({
   plugins: [react()],
   preview: {
     allowedHosts: [
-      "mkevinp.web.id"
+      "mkevinp.web.id",
+      "davinonline.web.id",
     ]
   }
 })
